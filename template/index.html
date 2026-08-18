@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Warehouse</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>📦 SmartStock</h2>
+
+        <a href="/">🏠 Dashboard</a>
+        <a href="#">📦 Inventory</a>
+        <a href="#">🛒 Orders</a>
+        <a href="#">🧠 Smart Allocation</a>
+        <a href="#">👷 Picking & Packing</a>
+        <a href="#">⚠️ Exceptions</a>
+        <a href="#">🚚 Dispatch</a>
+        <a href="#">📊 Analytics</a>
+    </div>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Warehouse Dashboard</h1>
+                <p>Smart operations & order fulfillment</p>
+            </div>
+
+            <div class="status">
+                🟢 System Online
+            </div>
+        </header>
+
+        <section class="cards">
+
+            <div class="card">
+                <span>📦</span>
+                <h3>Total Products</h3>
+                <strong>120</strong>
+            </div>
+
+            <div class="card">
+                <span>🛒</span>
+                <h3>Active Orders</h3>
+                <strong>35</strong>
+            </div>
+
+            <div class="card warning">
+                <span>⚠️</span>
+                <h3>Low Stock</h3>
+                <strong>8</strong>
+            </div>
+
+            <div class="card danger">
+                <span>🚨</span>
+                <h3>Out of Stock</h3>
+                <strong>3</strong>
+            </div>
+
+        </section>
+
+        <section class="decision-box">
+
+            <h2>🧠 Smart Decision Alert</h2>
+
+            <p>
+                <b>Order #1045</b> is marked as
+                <span class="urgent">URGENT</span>.
+            </p>
+
+            <p>
+                Required: <b>10 units</b>
+                &nbsp; | &nbsp;
+                Available: <b>7 units</b>
+            </p>
+
+            <div class="recommendation">
+                💡 <b>System Recommendation:</b>
+                Allocate 7 units immediately and create a shortage
+                alert for the remaining 3 units.
+            </div>
+
+            <button>Apply Recommendation</button>
+
+        </section>
+
+        <section class="orders">
+
+            <h2>🛒 Recent Orders</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Priority</th>
+                        <th>Items</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>#1045</td>
+                        <td><span class="urgent">URGENT</span></td>
+                        <td>10</td>
+                        <td>⚠️ Shortage</td>
+                    </tr>
+
+                    <tr>
+                        <td>#1046</td>
+                        <td>HIGH</td>
+                        <td>5</td>
+                        <td>📦 Picking</td>
+                    </tr>
+
+                    <tr>
+                        <td>#1047</td>
+                        <td>NORMAL</td>
+                        <td>3</td>
+                        <td>📦 Packed</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
